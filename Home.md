@@ -14,3 +14,15 @@ version_001: json message read DB management
 
 3. 기본 테이블 생성
 * CREATE TABLE users (id SERIAL PRIMARY KEY, username VARCHAR(32) NOT NULL, position VARCHAR(32), created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+
+## Json 구조
+{
+        "info" : 
+        {
+                "position" : "ST",
+                "username" : "alice"
+        },
+        "tablename" : "users"
+}
+
+
