@@ -94,7 +94,14 @@ version_001: json message read DB management
 
 * 조회 출력 예시
 
-[{"key1": "value1", "key2": "value2"}, {"key1": "value3", "key2": "value4"}]
+`[`
+
+  `{"key1": "value1", "key2": "value2"}, `
+
+  `{"key1": "value3", "key2": "value4"}`
+
+`]`
+
 
 
 * 삭제
