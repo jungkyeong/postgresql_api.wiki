@@ -31,48 +31,85 @@ version_001: json message read DB management
 ## jsoncpp 예시
 * 생성
 `    // make json file`
+
     `Json::Value resroot;`
+
     `resroot["tablename"] = "users";`
+
     `Json::Value info_obj;`
+
     `info_obj["username"] = "alice";`
+
     `info_obj["position"] = "ST";`
+
     `resroot["info"] = info_obj;`
+
     `Json::StreamWriterBuilder abuilder;`
+
     `std::string create_json_file = Json::writeString(abuilder, resroot);`
+
 
 * 수정
 `    // make json file`
+
     `Json::Value resroot_a;`
+
     `resroot_a["tablename"] = "users";`
+
     `resroot_a["switch_target_key"] = "username";`
+
     `resroot_a["switch_target_value"] = "alice";`
+
     `Json::Value info_obj_a;`
+
     `info_obj_a["username"] = "Bob";`
+
     `info_obj_a["position"] = "ST";`
+
     `resroot_a["info"] = info_obj_a;`
+
     `Json::StreamWriterBuilder abuilder_a;`
+
     `std::string modify_json_file = Json::writeString(abuilder_a, resroot_a);`
+
 
 * 조회
 `    // make json file`
+
     `Json::Value resroot_c;`
+
     `resroot_c["tablename"] = "users";`
+
     `resroot_c["wild_card"] = "true"; // wild card search`
+
     `Json::Value info_obj_c;`
+
     `info_obj_c["position"] = "ST";`
+
     `resroot_c["info"] = info_obj_c;`
+
     `Json::StreamWriterBuilder abuilder_c;`
+
     `std::string search_json_file = Json::writeString(abuilder_c, resroot_c);`
+
 
 * 삭제
 `    // make json file`
+
     `Json::Value resroot_d;`
+
     `resroot_d["tablename"] = "users";`
+
     `Json::Value info_obj_d;`
+
     `info_obj_d["position"] = "ST";`
+
     `resroot_d["info"] = info_obj_d;`
+
     `Json::StreamWriterBuilder abuilder_d;`
+
     `std::string remove_json_file = Json::writeString(abuilder_d, resroot_d);`
+
 
 
 
