@@ -16,13 +16,13 @@ version_001: json message read DB management
 * CREATE TABLE users (id SERIAL PRIMARY KEY, username VARCHAR(32) NOT NULL, position VARCHAR(32), created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
 
 ## Json 구조
-* {
-*         "info" : 
-*         {
-*                 "position" : "ST",
-*                 "username" : "alice"
-*         },
-*         "tablename" : "users"
-* }
+ {
+         "info" : 
+        {
+                 "position" : "ST",
+                "username" : "alice"
+         },
+        "tablename" : "users"
+ }
 
 
