@@ -26,3 +26,4 @@ version_001: json message read DB management
  }
 
 
+* 해당 API 내에서 DB 등록 시, Bool, int, binary 등 안 보고 무조건 string으로 저장하도록 되어 있음
