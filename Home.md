@@ -92,6 +92,10 @@ version_001: json message read DB management
 
     `std::string search_json_file = Json::writeString(abuilder_c, resroot_c);`
 
+* 조회 출력 예시
+
+[{"key1": "value1", "key2": "value2"}, {"key1": "value3", "key2": "value4"}]
+
 
 * 삭제
 `    // make json file`
