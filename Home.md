@@ -1,6 +1,7 @@
 ## 버전 관리
 
-version_001: json message read DB management
+* version_001: json message read DB management
+* version_002: offset, count 조회
 
 
 ## DB 설치 세팅
