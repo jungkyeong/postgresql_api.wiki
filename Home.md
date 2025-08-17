@@ -2,6 +2,7 @@
 
 * version_001: json message read DB management
 * version_002: offset, count 조회
+* version_003: 기간 조회
 
 
 ## DB 설치 세팅
@@ -86,7 +87,16 @@
     `resroot_c["count"] = "1";`
 
 
-    `resroot_c[offset"] = "1";`
+    `resroot_c["offset"] = "1";`
+
+
+    `resroot_c["date_label"] = "date_coulmn";`
+
+
+    `resroot_c["start_date"] = "2025-08-11 00:00:00";`
+
+
+    `resroot_c["end_date"] = "2025-08-20";`
 
 
     `Json::Value info_obj_c;`
