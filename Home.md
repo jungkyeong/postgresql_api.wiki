@@ -138,6 +138,10 @@
 
     `std::string remove_json_file = Json::writeString(abuilder_d, resroot_d);`
 
+### 참고
+- DBeaver로 테이블 조회
+- 좌측 단의 Database Navigator 클릭 -> keycloak -> Database -> keycloak -> Schemas -> public -> Tables 접근하여 조회
+
 
 
 
